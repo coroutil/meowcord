@@ -33,7 +33,6 @@ The server runs from `dist`, compiled by `tsc` (TypeScript 7 native). `bun run b
 - Branding goes through `client.instanceName`, `client.icon` and `client.logo`. Never hard-code a product name in user-facing strings.
 - Owner policy: no Quests, Orbs, ads, sponsored content, download-the-app prompts or upsells. Every account has Premium and every server is boost level 3 with 33 boosts. Nothing can be bought and every Shop item is free. Don't add code paths that gate features on payment.
 - Never clear rate limits, rows or accounts on a database you didn't create for the test run.
-- Pride flags are permanent. Never add a config key, environment variable, admin toggle, experiment or plugin setting that hides or disables pride badges, the pride picker, or flag picking at signup, and never make the `fosscordPride` plugin optional. Never add heterosexual or cisgender flags. `scripts/tests/pride-permanent.test.cjs` enforces this; don't weaken it.
 
 ## Workflow
 
